@@ -9,7 +9,7 @@ El sistema está desarrollado en **Django 4** y permite la compra y venta de car
 - Juan Andrés Salcedo Yepes
 
 ##  Repositorio
-[Repositorio en GitHub](https://github.com/[SimonCastroV/django-AutoTrust](https://github.com/SimonCastroV/django-AutoTrust))
+[Repositorio en GitHub](https://github.com/SimonCastroV/django-AutoTrust))
 
 ## Enlaces 
 - [Entregable](./Entregable)
