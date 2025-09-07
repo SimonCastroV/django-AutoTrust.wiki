@@ -12,7 +12,7 @@ El sistema está desarrollado en **Django 4** y permite la compra y venta de car
 [Repositorio en GitHub](https://github.com/TU_USUARIO/django-carros-usados)
 
 ## Enlaces 
-- [Clases y Modelos](./Clases-y-Modelos)
+- [Clases y Modelos](./Entregable)
 - [Reglas de Programación](./Reglas-de-Programacion)
 - [Guía de Estilo](./Guia-de-Estilo)
 
