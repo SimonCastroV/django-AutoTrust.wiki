@@ -1,4 +1,4 @@
-# 1
+# 1. logo del equipo
 <img width="366" height="366" alt="image" src="https://github.com/user-attachments/assets/0ff8a3f8-ac74-4c49-8759-f18f1350bc83" />
 
 # 2. Modelo verbal definitivo
@@ -88,5 +88,5 @@ El alcance del proyecto se centrará en el desarrollo de un **MVP (Producto Mín
 - Reducción de fraudes mediante validación de usuarios y control administrativo.  
 - Posibilidad de convertir la plataforma en un modelo de negocio sostenible (monetización por anuncios destacados, publicidad, comisiones o membresías premium).  
 
-# 3
+# 3. Diagrama de clases
 <img width="1056" height="478" alt="image" src="https://github.com/user-attachments/assets/272b4a3a-4c1a-49e4-914e-71ebefc07e5f" />
