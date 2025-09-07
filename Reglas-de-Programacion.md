@@ -13,7 +13,7 @@ from django.db import models
 from django.contrib.auth.models import User
 
 from main.models import Carro
-
+```
 ## 2. Reglas para Modelos (models.py)
 
 - Todo modelo debe heredar de `models.Model`.  
@@ -30,7 +30,7 @@ class Carro(models.Model):
     def __str__(self):
         return f"{self.Marca} {self.Modelo} - {self.PrecioCarro}"
 
-
+```
 
 ## 3. Reglas para Controladores, Vistas, Templates y Rutas
 
@@ -51,7 +51,7 @@ class ListaCarrosView(ListView):
     model = Carro
     template_name = "CarrosList.html"
 
-
+```
 ## 3.2 Vistas (templates)
 
 -Todos los templates deben ser HTML y ubicarse en templates/.
@@ -59,7 +59,7 @@ class ListaCarrosView(ListView):
 -Usar nombres descriptivos en CamelCase: CarrosList.html, PublicacionDetail.html.
 
 ## Ejemplo:
-```python
+```html
 {% extends "base.html" %}
 
 {% block content %}
@@ -71,7 +71,7 @@ class ListaCarrosView(ListView):
   </ul>
 {% endblock %}
 
-
+```
 ## 3.3 Rutas (urls.py)
 
 -Toda ruta debe estar asociada a una vista válida.
@@ -86,3 +86,4 @@ from .views import ListaCarrosView
 urlpatterns = [
     path("carros/", ListaCarrosView.as_view(), name="ListaCarros"),
 ]
+```
