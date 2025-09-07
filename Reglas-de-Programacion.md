@@ -20,7 +20,7 @@ from main.models import Carro
 - Los atributos deben usar **CamelCase**.    
 - Usar tipos de datos adecuados: `CharField`, `IntegerField`, `DecimalField`, `DateField`, etc.  
 
-### Ejemplo:
+## Ejemplo:
 ```python
 class Carro(models.Model):
     Marca = models.CharField(max_length=100)
@@ -36,13 +36,13 @@ class Carro(models.Model):
 
 ---
 
-### 3.1 Controladores (views.py)
+## 3.1 Controladores (views.py)
 - Todas las vistas deben manejar errores con `try/except`.  
 - Usar **Class-Based Views (CBV)** cuando la lógica sea compleja.  
 - Métodos y funciones deben estar en **CamelCase** (ejemplo: `GetCarrosDisponibles()`).  
 - No se permite lógica de negocio compleja en la vista (debe delegarse a modelos o servicios).  
 
-#### Ejemplo:
+## Ejemplo:
 ```python
 from django.views.generic import ListView
 from .models import Carro
@@ -52,13 +52,13 @@ class ListaCarrosView(ListView):
     template_name = "CarrosList.html"
 
 
-### 3.2 Vistas (templates)
+## 3.2 Vistas (templates)
 
 -Todos los templates deben ser HTML y ubicarse en templates/.
 -Deben extender siempre de base.html.
 -Usar nombres descriptivos en CamelCase: CarrosList.html, PublicacionDetail.html.
 
-####Ejemplo:
+## Ejemplo:
 ```python
 {% extends "base.html" %}
 
@@ -72,13 +72,13 @@ class ListaCarrosView(ListView):
 {% endblock %}
 
 
-### 3.3 Rutas (urls.py)
+## 3.3 Rutas (urls.py)
 
 -Toda ruta debe estar asociada a una vista válida.
 {Cada ruta debe tener obligatoriamente el parámetro name="".
 -Los nombres de rutas deben estar en CamelCase: ListaCarros, DetallePublicacion.
 
-####Ejemplo:
+## Ejemplo:
 ```python
 from django.urls import path
 from .views import ListaCarrosView
