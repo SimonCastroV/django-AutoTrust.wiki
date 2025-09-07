@@ -13,7 +13,7 @@ El sistema está desarrollado en **Django 4** y permite la compra y venta de car
 
 ## Enlaces 
 - [Entregable](./Entregable)
-- [Guía de Estilo](./Guias de estilo)
+- [Guía de Estilo](./Guia-de-estilo)
 - [Reglas de Programación](./Reglas-de-Programacion)
 
 
