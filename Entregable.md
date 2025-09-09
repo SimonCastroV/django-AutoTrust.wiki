@@ -90,3 +90,7 @@ El alcance del proyecto se centrará en el desarrollo de un **MVP (Producto Mín
 
 # 3. Diagrama de clases
 <img width="1056" height="478" alt="image" src="https://github.com/user-attachments/assets/272b4a3a-4c1a-49e4-914e-71ebefc07e5f" />
+
+# 4. Diagrama de arquitectura
+![Imagen de WhatsApp 2025-09-08 a las 18 03 20_f1698373](https://github.com/user-attachments/assets/ec16c805-6e98-479d-a3d9-01d8dea1b78f)
+
